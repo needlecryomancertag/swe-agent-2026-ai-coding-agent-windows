@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="SWE-agent 2026 logo" width="96"></p>
 <h1 align="center">SWE-agent 2026</h1>
 <p align="center">Research coding agent that fixes GitHub issues inside a Docker sandbox and saves every step as an inspectable trajectory</p>
+<p align="center"><b>SWE-agent 2026 1.1.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -151,6 +152,14 @@ Released 22 May 2025. The trajectory format changed, with messages replaced by q
 No. SWE-agent installs from source with pip inside a virtual environment. There is a Codespaces button in the README if you would rather try it in a browser first, and the docs describe container setups for CI.
 
 </details>
+
+<details>
+<summary>Where can I download SWE-agent 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the SWE-agent 2026 1.1.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: swe agent 2026 free download, swe agent 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
