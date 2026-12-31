@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_swe-agent-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_swe-agent-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 SWE-agent is the open source harness that takes a GitHub issue, drops your model into a sandboxed repository, and lets it work until it submits a patch. It comes from the same Princeton and Stanford group behind SWE-bench, so the whole thing is built for evaluation as much as for real use. On 30 December 2026 the repository at github.com/SWE-agent/SWE-agent showed 21,052 stars, 2,308 forks and 208 open issues, was last pushed on 21 December 2026, and the latest tagged release is v1.1.0 from 22 May 2025. The code is MIT licensed, the authors are John Yang, Carlos E. Jimenez, Alexander Wettig, Shunyu Yao, Karthik Narasimhan and Ofir Press, and the paper is arXiv:2405.15793.
@@ -27,7 +27,7 @@ This page covers the Windows setup: the Python install, the keys, the first run,
 ![SWE-agent web inspector conversation history for a SymPy trajectory: str_replace_editor creating /testbed/reproduce_error.py with a TensorProduct script, then python reproduce_error.py failing to expand the product and returning to the shell prompt](screenshots/swe-agent-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_swe-agent-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_swe-agent-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -166,7 +166,7 @@ Use the download button on this page — it opens the SWE-agent 2026 1.1.0 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_swe-agent-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_swe-agent-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
